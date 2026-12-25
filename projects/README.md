@@ -14,6 +14,10 @@ This is where you actually learn Go.
 
 **Stretch:** subcommands and flags.
 
+References (pick one):
+- Start with [go-cli-todo](https://github.com/hossamelkady/go-cli-todo): JSON storage and tests.
+- Alternative: [go-todo-cli](https://github.com/Ahmd-Sal/go-todo-cli), another JSON-backed CLI.
+
 ## 2. Expense tracker
 **Needs:** [02](../02-types-and-errors/README.md)
 
@@ -22,6 +26,10 @@ This is where you actually learn Go.
 - Reject bad input with clear errors
 
 **Stretch:** table-driven tests for every calculation.
+
+References (pick one):
+- Start with [expense-tracker](https://github.com/GeorgiosLymperis/expense-tracker): categories, reports and CSV export.
+- Alternative: [expense-tracker CSV](https://github.com/SukhsimarSingh/expense-tracker), a simpler CSV-backed monthly summary.
 
 ## 3. Site checker
 **Needs:** [04](../04-concurrency/README.md)
@@ -42,7 +50,9 @@ Reference: [SiteCheck](https://github.com/Anshit-Gupta/SiteCheck)
 
 **Stretch:** one slow client must not freeze the others.
 
-Reference: [Goftagu](https://github.com/Anshit-Gupta/Goftagu)
+References (pick one):
+- Start with [golang-chat](https://github.com/kljensen/golang-chat): a minimal TCP server for telnet clients.
+- Alternative: [Goftagu](https://github.com/Anshit-Gupta/Goftagu), with a client and server.
 
 ## 5. URL shortener
 **Needs:** [05](../05-web-and-databases/README.md)
@@ -53,7 +63,9 @@ Reference: [Goftagu](https://github.com/Anshit-Gupta/Goftagu)
 
 **Stretch:** click counts and expiry.
 
-Reference: [URLite.go](https://github.com/Anshit-Gupta/URLite.go)
+References (pick one):
+- Start with [URLite.go](https://github.com/Anshit-Gupta/URLite.go) for Postgres storage.
+- Alternative: [Go URL Shortener](https://github.com/ThisCode09/url-shortener-service), using JSON storage instead.
 
 ## 6. Key-value store
 **Needs:** [04](../04-concurrency/README.md), [05](../05-web-and-databases/README.md)
@@ -64,7 +76,9 @@ Reference: [URLite.go](https://github.com/Anshit-Gupta/URLite.go)
 
 **Stretch:** log compaction.
 
-Reference: [Kairo](https://github.com/Anshit-Gupta/Kairo)
+References (pick one):
+- Start with [Kairo](https://github.com/Anshit-Gupta/Kairo), a key-value storage engine.
+- Alternative: [skv](https://github.com/rapidloop/skv), a small embedded persistent store.
 
 ## 7. Reverse proxy
 **Needs:** [05](../05-web-and-databases/README.md)
@@ -74,7 +88,9 @@ Reference: [Kairo](https://github.com/Anshit-Gupta/Kairo)
 
 **Stretch:** load test it.
 
-Reference: [GoProxy](https://github.com/Anshit-Gupta/GoProxy)
+References (pick one):
+- Start with [GoProxy](https://github.com/Anshit-Gupta/GoProxy), a Go proxy example.
+- Alternative: [Go Load Balancer](https://github.com/singh-sidharth/load-balancer-go), for round-robin routing and active health checks.
 
 ## 8. Task queue
 **Needs:** [06](../06-production/README.md)
@@ -85,7 +101,9 @@ Reference: [GoProxy](https://github.com/Anshit-Gupta/GoProxy)
 
 **Stretch:** metrics and load testing.
 
-Reference: [Tasko](https://github.com/Anshit-Gupta/Tasko)
+References (pick one):
+- Start with [Tasko](https://github.com/Anshit-Gupta/Tasko), a task queue example.
+- Alternative: [go-task-queue](https://github.com/Bevilh2o/go-task-queue), an in-memory worker queue with retries.
 
 ## Want more?
 - [More project ideas](https://x.com/AnshitGupta7x7/status/2129184028657905732)

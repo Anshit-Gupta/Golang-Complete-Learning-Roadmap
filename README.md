@@ -101,12 +101,21 @@ Read a little, then build. If you've watched three videos and written no code, s
 
 ### [Projects](projects/README.md)
 
+- [go-cli-todo](https://github.com/hossamelkady/go-cli-todo)
+- [go-todo-cli](https://github.com/Ahmd-Sal/go-todo-cli)
+- [expense-tracker with JSON](https://github.com/GeorgiosLymperis/expense-tracker)
+- [expense-tracker with CSV](https://github.com/SukhsimarSingh/expense-tracker)
 - [SiteCheck](https://github.com/Anshit-Gupta/SiteCheck)
 - [Goftagu](https://github.com/Anshit-Gupta/Goftagu)
+- [golang-chat](https://github.com/kljensen/golang-chat)
 - [URLite.go](https://github.com/Anshit-Gupta/URLite.go)
+- [Go URL Shortener (JSON storage)](https://github.com/ThisCode09/url-shortener-service)
 - [Kairo](https://github.com/Anshit-Gupta/Kairo)
+- [skv (embedded store)](https://github.com/rapidloop/skv)
 - [GoProxy](https://github.com/Anshit-Gupta/GoProxy)
+- [Go Load Balancer](https://github.com/singh-sidharth/load-balancer-go)
 - [Tasko](https://github.com/Anshit-Gupta/Tasko)
+- [go-task-queue (in-memory)](https://github.com/Bevilh2o/go-task-queue)
 - [More project ideas](https://x.com/AnshitGupta7x7/status/2129184028657905732)
 
 ## Contributing
