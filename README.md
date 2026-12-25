@@ -24,7 +24,8 @@ Read a little, then build. If you've watched three videos and written no code, s
 
 ## All the links
 
-### Official
+### General
+
 - [Install Go](https://go.dev/doc/install)
 - [A Tour of Go](https://go.dev/tour/)
 - [Go docs](https://go.dev/doc/)
@@ -32,24 +33,81 @@ Read a little, then build. If you've watched three videos and written no code, s
 - [Standard library](https://pkg.go.dev/std)
 - [Playground](https://go.dev/play)
 - [Go blog](https://go.dev/blog/)
-
-### Learn
 - [Go by Example](https://gobyexample.com/)
 - [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests/)
 - [Go basics video](https://www.youtube.com/watch?v=tgGNwG_UxFo)
 - [Let's Go](https://lets-go.alexedwards.net/) (paid book, web development)
-
-### Practice
 - [Exercism Go track](https://exercism.org/tracks/go)
 - [Gophercises](https://gophercises.com/)
 - [59 Go projects playlist, Akhil Sharma](https://www.youtube.com/playlist?list=PL5dTjWUk_cPYztKD7WxVFluHvpBNM28N9)
 - [Vidya Bodha builds](https://vidya-bodha.com/build)
 - [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x)
 - [CodeCrafters](https://codecrafters.io/) (paid)
-
-### Explore
 - [Go roadmap](https://roadmap.sh/golang)
 - [Awesome Go](https://github.com/avelino/awesome-go)
+
+### [01. Basics](01-basics/README.md)
+
+- [Tutorial: Getting started](https://go.dev/doc/tutorial/getting-started)
+- [Slices: usage and internals](https://go.dev/blog/slices-intro)
+
+### [02. Types and errors](02-types-and-errors/README.md)
+
+- [Error handling and Go](https://go.dev/blog/error-handling-and-go)
+- [Working with errors](https://go.dev/blog/go1.13-errors)
+- [Tutorial: Generics](https://go.dev/doc/tutorial/generics)
+
+### [03. Testing and tooling](03-testing-and-tooling/README.md)
+
+- [Tutorial: Create a module](https://go.dev/doc/tutorial/create-module)
+- [How to write Go code](https://go.dev/doc/code)
+- [Organizing a Go module](https://go.dev/doc/modules/layout)
+- [Tutorial: Fuzzing](https://go.dev/doc/tutorial/fuzz)
+- [golangci-lint](https://golangci-lint.run/)
+
+### [04. Concurrency](04-concurrency/README.md)
+
+- [Tour: Concurrency](https://go.dev/tour/concurrency/1)
+- [Go wiki: Learn Concurrency](https://go.dev/wiki/LearnConcurrency) (ordered reading list)
+- [Pipelines and cancellation](https://go.dev/blog/pipelines)
+- [The context package](https://go.dev/blog/context)
+
+### [05. Web and databases](05-web-and-databases/README.md)
+
+- [Writing web applications](https://go.dev/doc/articles/wiki/)
+- [Routing in the standard library](https://go.dev/blog/routing-enhancements)
+- [Tutorial: Accessing a database](https://go.dev/doc/tutorial/database-access)
+- [Tutorial: REST API with Gin](https://go.dev/doc/tutorial/web-service-gin)
+- [chi](https://github.com/go-chi/chi): a small router
+- [sqlc](https://sqlc.dev/): type-safe Go from SQL
+
+### [06. Production](06-production/README.md)
+
+- [Structured logging with slog](https://go.dev/blog/slog)
+- [Tutorial: govulncheck](https://go.dev/doc/tutorial/govulncheck)
+- [Code review comments](https://go.dev/wiki/CodeReviewComments)
+- [hey](https://github.com/rakyll/hey): HTTP load testing
+
+### [07. Advanced](07-advanced/README.md)
+
+- [Diagnostics](https://go.dev/doc/diagnostics)
+- [GC guide](https://go.dev/doc/gc-guide)
+- [Go memory model](https://go.dev/ref/mem)
+- [100 Go Mistakes](https://100go.co/)
+- [Language spec](https://go.dev/ref/spec)
+- [Fly.io distributed systems challenges](https://fly.io/dist-sys/)
+- [MIT 6.5840](https://pdos.csail.mit.edu/6.824/) (Raft, in Go)
+- [Writing an Interpreter in Go](https://interpreterbook.com/) (paid book)
+
+### [Projects](projects/README.md)
+
+- [SiteCheck](https://github.com/Anshit-Gupta/SiteCheck)
+- [Goftagu](https://github.com/Anshit-Gupta/Goftagu)
+- [URLite.go](https://github.com/Anshit-Gupta/URLite.go)
+- [Kairo](https://github.com/Anshit-Gupta/Kairo)
+- [GoProxy](https://github.com/Anshit-Gupta/GoProxy)
+- [Tasko](https://github.com/Anshit-Gupta/Tasko)
+- [More project ideas](https://x.com/AnshitGupta7x7/status/2129184028657905732)
 
 ## Contributing
 
