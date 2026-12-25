@@ -1,5 +1,7 @@
 # Learn Go by Building
 
+If this roadmap helps you, consider starring the repo to support it.
+
 Zero to advanced, in order. Every stage ends in something that runs.
 
 New to the syntax? Start at [01](01-basics/README.md). Already comfortable? Jump to [the projects](projects/README.md).
