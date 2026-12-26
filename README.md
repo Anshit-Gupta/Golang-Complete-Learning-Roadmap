@@ -125,3 +125,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 ---
 
 Maintained by [Anshit Gupta](https://x.com/AnshitGupta7x7).
+
+## Stargazers
+
+[![Stargazers](STARGAZERS.svg)](https://github.com/Anshit-Gupta/Golang-Roadmap/stargazers)

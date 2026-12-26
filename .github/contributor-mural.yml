@@ -1,0 +1,6 @@
+style: grid
+output: STARGAZERS.svg
+limit: 500
+sort: none
+stargazers: {repo: Anshit-Gupta/Golang-Roadmap, max: 500}
+grid: {columns: 8, avatar_size: 64, shape: circle, show_names: false}
